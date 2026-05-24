@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs y datos locales
+error.log
+history.jsonl
+/tmp/jarvis.log
+
+# Modelo de voz (muy grande, se descarga aparte)
+voices/
+
+# Archivos de test clínico
+test_caso_clinico.py
+test_jarvis_clinico.py
